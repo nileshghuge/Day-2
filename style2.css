@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+      font-family: "Poppins", sans-serif;
+      font-weight: 500;
+      font-style: normal;
+}
+header{
+    background: royalblue;
+}
+ul{
+    display: flex;
+    padding: 28px;
+}
+li{
+    margin-right: 5vh;
+    list-style: none;
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size:18px;
+}
+
+.container{
+    height: 100vh;
+    /* background: red; */
+    display:flex;  
+   
+}
+.left{
+    height: 100vh;
+    width: 50vw;
+     /* background: lightcoral; */
+}
+.right{
+    height: 100vh;
+    width: 50vw;
+    /* background:yellow; */
+
+}
+
+.content{
+    position: relative;
+    top: 15%;
+    padding: 0px 50px;
+}
+
+.title{
+    font-size: 55px;
+    line-height: 60px;
+}
+.btn{
+    outline: none;
+    border: none;
+    background: royalblue;
+    color: white;
+    font-size: 20px;
+    padding: 10px 40px;
+    font-weight: bolder;
+    border-radius:8px;
+    margin-top: 10px;
+}
+.imgContainer{
+    position: relative;
+    top: 5%;
+    left: 25%;
+}
+
+
+.mainContainer{
+    height: 100vh;
+    /* background: yellow; */
+    display: flex;
+}
+.mainleft{
+    height: 100vh;
+    width: 50vw;
+    /* background: sandybrown; */
+}
+.mainright{
+    height: 100vh;
+    width: 50vw;
+    /* background: green; */
+}
+.content2{
+    position: relative;
+    right: 5%;
+    padding: 0px 50px;
+}
+.title2{
+    font-size: 50px;
+    line-height: 60px;
+}
+.btn2{
+    outline: none;
+    border: none;
+    background: royalblue;
+    color: white;
+    font-size: 20px;
+    padding: 10px 40px;
+    font-weight: bolder;
+    border-radius:8px;
+    margin-top: 10px;
+}
+
+
+
+.aboutimgcontainers{
+    position: relative;
+    top: 10%;
+    left: 10%;
+}
